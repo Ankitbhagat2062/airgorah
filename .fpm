@@ -4,7 +4,7 @@
 --version 0.9.0
 --description "A WiFi security auditing software"
 --url "https://github.com/ankitbhagat2062/airgorah"
---maintainer "Ankit Bhagat <ankit.@live.fr>"
+--maintainer "Ankit Bhagat <ankit.bhagat@live.fr>"
 
 --provides airgorah
 --conflicts airgorah
