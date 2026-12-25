@@ -6,10 +6,10 @@ members = ["crates/common", "crates/agent", "crates/gui"]
 version = "0.9.0"
 edition = "2024"
 license = "MIT"
-authors = ["Martin Olivier <martin.olivier@live.fr>"]
-homepage = "https://github.com/martin-olivier/airgorah"
-repository = "https://github.com/martin-olivier/airgorah"
-documentation = "https://github.com/martin-olivier/airgorah/wiki"
+authors = ["Ankit Bhagat <ankit.bhagat@live.fr>"]
+homepage = "https://github.com/ankitbhagat2062/airgorah"
+repository = "https://github.com/ankitbhagat2062/airgorah"
+documentation = "https://github.com/ankitbhagat2062/airgorah/wiki"
 readme = "README.md"
 
 [workspace.dependencies]
